@@ -88,15 +88,15 @@ Watch Monty eat through my GitHub activity — updated daily:
 <!-- DAILY QUOTE -->
 **Qwen3.8 27B · GPU server**
 
-> UNIX is very simple, it just needs a genius to understand its simplicity.
+> Machine learning, like many technical fields, evolves as the community of researchers builds on top of one another's work.
 >
-> — *Dennis Ritchie* (Computer science) · [source](https://en.wikiquote.org/wiki/Dennis_Ritchie)
+> — *Andrew Ng* (Artificial intelligence) · [source](https://www.deeplearning.ai/the-batch/a-solid-foundation-for-a-rewarding-career)
 
 **Qwen3.5 9B MTP · Mac**
 
-> But I think, you know, that's it's really a nature of the, of the problem rather than something fundamental in the algorithm, I think.
+> If I knew I was going to die today, I think I should still want to hear the cricket scores.
 >
-> — *David Silver* (Reinforcement learning) · [source](https://www.talkrl.com/episodes/david-silver-rcl-2024/transcript)
+> — *G. H. Hardy* (Mathematics) · [source](https://en.wikiquote.org/wiki/G._H._Hardy)
 <!-- /DAILY QUOTE -->
 
 <sub>*Both quotes are generated daily on local hardware.*</sub>
