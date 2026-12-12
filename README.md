@@ -88,15 +88,15 @@ Watch Monty eat through my GitHub activity — updated daily:
 <!-- DAILY QUOTE -->
 **Qwen3.8 27B · GPU server**
 
-> The moving power of mathematical invention is not reasoning, but imagination.
+> To gaze up from the ruins of the oppressive present towards the stars is to recognise the indestructible world of laws, to strengthen faith in reason, to realise the " harmonia mundi " that transfuses all phenomena, and that never has been, nor will be, disturbed.
 >
-> — *Augustus De Morgan* (Mathematics) · [source](https://en.wikiquote.org/wiki/Augustus_De_Morgan)
+> — *Hermann Weyl* (Mathematics) · [source](https://en.wikiquote.org/wiki/Hermann_Weyl)
 
 **Qwen3.5 9B MTP · Mac**
 
-> Familiar things happen, and mankind does not bother about them. It requires a very unusual mind to undertake the analysis of the obvious.
+> Time is the primitive form of the stream of consciousness....If we project ourselves outside the stream of consciousness and represent its content as an object, it becomes an event happening in time, the separate stages of which stand to one another in the relations of earlier and later.
 >
-> — *Alfred North Whitehead* (Mathematics) · [source](https://en.wikiquote.org/wiki/Alfred_North_Whitehead)
+> — *Hermann Weyl* (Mathematics) · [source](https://en.wikiquote.org/wiki/Hermann_Weyl)
 <!-- /DAILY QUOTE -->
 
 <sub>*Both quotes are generated daily on local hardware.*</sub>
