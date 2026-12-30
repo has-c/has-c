@@ -88,15 +88,15 @@ Watch Monty eat through my GitHub activity — updated daily:
 <!-- DAILY QUOTE -->
 **Qwen4 35B A3B · GPU server**
 
-> The scientists from Franklin to Morse were clear thinkers and did not produce erroneous theories. The scientists of today think deeply instead of clearly. One must be sane to think clearly, but one can think deeply and be quite insane.
+> Rightness of limitation is essential for growth of reality. Unlimited possibility and abstract creativity can procure nothing. The limitation, and the basis arising from what is already actual, are both of them necessary and interconnected.
 >
-> — *Nikola Tesla* (Invention) · [source](https://en.wikiquote.org/wiki/Nikola_Tesla)
+> — *Alfred North Whitehead* (Mathematics) · [source](https://en.wikiquote.org/wiki/Alfred_North_Whitehead)
 
 **Qwen3.5 9B MTP · Mac**
 
-> The purpose of computing is insight, not numbers.
+> On a more personal note, I see many similarities between India's Dalit problems and the African-American problems that have rocked the US since its beginnings. For this reason, I personally take Dr. Ambedkar as one of my heroes.
 >
-> — *Richard Hamming* (Computer science) · [source](https://en.wikiquote.org/wiki/Richard_Hamming)
+> — *David Mumford* (Mathematics) · [source](https://en.wikiquote.org/wiki/David_Mumford)
 <!-- /DAILY QUOTE -->
 
 <sub>*Both quotes are generated daily on local hardware.*</sub>
