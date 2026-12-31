@@ -88,15 +88,15 @@ Watch Monty eat through my GitHub activity — updated daily:
 <!-- DAILY QUOTE -->
 **Qwen4 35B A3B · GPU server**
 
-> De quelque manière que Dieu aurait créé le monde, il aurait toujours été régulier et dans un certain ordre général. Mais Dieu a choisi celui qui est le plus parfait, c’est-à-dire celui qui est en même temps le plus simple en hypothèses et le plus riche en phénomènes...
+> The public has a distorted view of science, because children are taught in school that science is a collection of firmly established truths. In fact, science is not a collection of truths. It is a continuing exploration of mysteries.
 >
-> — *Gottfried Wilhelm Leibniz* (Mathematics) · [source](https://en.wikiquote.org/wiki/Gottfried_Wilhelm_Leibniz)
+> — *Freeman Dyson* (Mathematics) · [source](https://en.wikiquote.org/wiki/Freeman_Dyson)
 
 **Qwen3.5 9B MTP · Mac**
 
-> Ce miracle de l'Analyse, prodige du monde des idées, objet presque amphibie entre l'Être et le Non-être, que nous appelons racine imaginaire.
+> One of the effects of civilization is to diminish the rigour of the application of the law of natural selection. It preserves weakly lives that would have perished in barbarous lands.
 >
-> — *Gottfried Wilhelm Leibniz* (Mathematics) · [source](https://en.wikiquote.org/wiki/Gottfried_Wilhelm_Leibniz)
+> — *Francis Galton* (Statistics) · [source](https://en.wikiquote.org/wiki/Francis_Galton)
 <!-- /DAILY QUOTE -->
 
 <sub>*Both quotes are generated daily on local hardware.*</sub>
