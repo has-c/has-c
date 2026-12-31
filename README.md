@@ -88,15 +88,15 @@ Watch Monty eat through my GitHub activity — updated daily:
 <!-- DAILY QUOTE -->
 **Qwen4 35B A3B · GPU server**
 
-> Relying on intelligence alone to pull things off at the last minute may work for a while, but generally speaking at the graduate level or higher it doesn't. One needs to do a serious amount of reading and writing, and not just thinking, in order to get anywhere serious in mathematics.
+> De quelque manière que Dieu aurait créé le monde, il aurait toujours été régulier et dans un certain ordre général. Mais Dieu a choisi celui qui est le plus parfait, c’est-à-dire celui qui est en même temps le plus simple en hypothèses et le plus riche en phénomènes...
 >
-> — *Terence Tao* (Mathematics) · [source](https://en.wikiquote.org/wiki/Terence_Tao)
+> — *Gottfried Wilhelm Leibniz* (Mathematics) · [source](https://en.wikiquote.org/wiki/Gottfried_Wilhelm_Leibniz)
 
 **Qwen3.5 9B MTP · Mac**
 
-> The two races which have founded the mathematics, those of the Sanscrit and Greek languages, have been the two which have independently formed systems of logic.
+> Ce miracle de l'Analyse, prodige du monde des idées, objet presque amphibie entre l'Être et le Non-être, que nous appelons racine imaginaire.
 >
-> — *Augustus De Morgan* (Mathematics) · [source](https://en.wikiquote.org/wiki/Augustus_De_Morgan)
+> — *Gottfried Wilhelm Leibniz* (Mathematics) · [source](https://en.wikiquote.org/wiki/Gottfried_Wilhelm_Leibniz)
 <!-- /DAILY QUOTE -->
 
 <sub>*Both quotes are generated daily on local hardware.*</sub>
