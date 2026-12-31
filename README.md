@@ -88,15 +88,15 @@ Watch Monty eat through my GitHub activity — updated daily:
 <!-- DAILY QUOTE -->
 **Qwen4 35B A3B · GPU server**
 
-> "Nature laughs at the difficulties of integration."
+> We'll show you that you can build a mind from many little parts, each mindless by itself.
 >
-> — *Pierre-Simon Laplace* (Mathematics) · [source](https://en.wikiquote.org/wiki/Pierre-Simon_Laplace)
+> — *Marvin Minsky* (Artificial intelligence) · [source](https://en.wikiquote.org/wiki/Marvin_Minsky)
 
 **Qwen3.5 9B MTP · Mac**
 
-> Thinking doesn't guarantee that we won't make mistakes. But not thinking guarantees that we will.
+> Conventional wisdom, fooled by our misleading "physical intuition", is that the real world is continuous, and that discrete models are necessary evils for approximating the "real" world, due to the innate discreteness of the digital computer.
 >
-> — *Leslie Lamport* (Computer science) · [source](https://en.wikiquote.org/wiki/Leslie_Lamport)
+> — *Doron Zeilberger* (Mathematics) · [source](https://en.wikiquote.org/wiki/Doron_Zeilberger)
 <!-- /DAILY QUOTE -->
 
 <sub>*Both quotes are generated daily on local hardware.*</sub>
