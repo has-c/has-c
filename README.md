@@ -88,15 +88,15 @@ Watch Monty eat through my GitHub activity — updated daily:
 <!-- DAILY QUOTE -->
 **Qwen4 35B A3B · GPU server**
 
-> That logic, as a science, is susceptible of very wide applications is admitted; but it is equally certain that its ultimate forms and processes are mathematical.
+> People almost invariably arrive at their beliefs not on the basis of proof but on the basis of what they find attractive.
 >
-> — *George Boole* (Mathematics) · [source](https://en.wikiquote.org/wiki/George_Boole)
+> — *Blaise Pascal* (Mathematics) · [source](https://en.wikiquote.org/wiki/Blaise_Pascal)
 
 **Qwen3.5 9B MTP · Mac**
 
-> All the elements will be seen mixed together in a great whirling mass, now borne towards the centre of the world, now towards the sky; and now furiously rushing from the South towards the frozen North, and sometimes from the East towards the West, and then again from this hemisphere to the other.
+> Some great people are leaders and others are more lucky, in the right place at the right time. I'd put myself in the latter category. But I'd never call myself a normal designer of anything.
 >
-> — *Leonardo da Vinci* (Invention) · [source](https://en.wikiquote.org/wiki/Leonardo_da_Vinci)
+> — *Steve Wozniak* (Computer science) · [source](https://en.wikiquote.org/wiki/Steve_Wozniak)
 <!-- /DAILY QUOTE -->
 
 <sub>*Both quotes are generated daily on local hardware.*</sub>
