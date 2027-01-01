@@ -88,15 +88,15 @@ Watch Monty eat through my GitHub activity — updated daily:
 <!-- DAILY QUOTE -->
 **Qwen4 35B A3B · GPU server**
 
-> Nam filum labyrintho de compositione continui deque maximo et minimo ac indesignabili at que infinito non nisi geometria praebere potest, ad metaphysicam vero solidam nemo veniet, nisi qui illac transiverit.
+> I am acutely aware of the fact that the marriage between mathematics and physics, which was so enormously fruitful in past centuries, has recently ended in divorce.
 >
-> — *Gottfried Wilhelm Leibniz* (Mathematics) · [source](https://en.wikiquote.org/wiki/Gottfried_Wilhelm_Leibniz)
+> — *Freeman Dyson* (Mathematics) · [source](https://en.wikiquote.org/wiki/Freeman_Dyson)
 
 **Qwen3.5 9B MTP · Mac**
 
-> Our family are an alternate stratification of poetry and mathematics.
+> A good cause can become bad if we fight for it with means that are indiscriminately murderous. A bad cause can become good if enough people fight for it in a spirit of comradeship and self-sacrifice. In the end it is how you fight, as much as why you fight, that makes your cause good or bad.
 >
-> — *Ada Lovelace* (Computer science) · [source](https://en.wikiquote.org/wiki/Ada_Lovelace)
+> — *Freeman Dyson* (Mathematics) · [source](https://en.wikiquote.org/wiki/Freeman_Dyson)
 <!-- /DAILY QUOTE -->
 
 <sub>*Both quotes are generated daily on local hardware.*</sub>
