@@ -88,15 +88,15 @@ Watch Monty eat through my GitHub activity — updated daily:
 <!-- DAILY QUOTE -->
 **Qwen4 35B A3B · GPU server**
 
-> The necessity of this psychic stepping back (or up) to the metalevel is probably what is meant when people say that a sense of perspective is needed for an appreciation of humor. It also explains why dogmatists, idealogues, and others with one-track minds are often notoriously humorless.
+> A good technical writer, trying not to be obvious about it, but says everything twice: formally and informally. Or maybe three times.
 >
-> — *John Allen Paulos* (Mathematics) · [source](https://en.wikiquote.org/wiki/John_Allen_Paulos)
+> — *Donald Knuth* (Computer science) · [source](https://en.wikiquote.org/wiki/Donald_Knuth)
 
 **Qwen3.5 9B MTP · Mac**
 
-> If I knew I was going to die today, I think I should still want to hear the cricket scores.
+> Any girl can be glamorous. All you have to do is stand still and look stupid.
 >
-> — *G. H. Hardy* (Mathematics) · [source](https://en.wikiquote.org/wiki/G._H._Hardy)
+> — *Hedy Lamarr* (Invention) · [source](https://en.wikiquote.org/wiki/Hedy_Lamarr)
 <!-- /DAILY QUOTE -->
 
 <sub>*Both quotes are generated daily on local hardware.*</sub>
